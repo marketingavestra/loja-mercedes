@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(rm -rf \"c:/Users/LB-GROUP/Documents/segundo cérebro/Cofre/Jonas/Automação Empresarial/clientes/Mercedes/loja-prodoeste-master/.vercel\" 2>&1 && echo \"OK\")",
+      "Bash(git branch *)",
+      "Bash(git remote *)",
+      "Bash(git add *)",
+      "Bash(git commit *)"
+    ],
+    "additionalDirectories": [
+      "c:\\Users\\LB-GROUP\\Documents\\segundo cérebro\\Cofre\\Jonas\\Automação Empresarial\\clientes\\Mercedes\\loja-prodoeste-master"
+    ]
+  }
+}
